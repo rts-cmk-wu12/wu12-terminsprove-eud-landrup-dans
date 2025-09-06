@@ -1,0 +1,31 @@
+@use "../variables";
+
+.calendar-page {
+    width: 411px;
+    height: 823px;
+    background-color: variables.$primary-color;
+
+    &__box {
+        display: grid;
+        margin: 0 auto;
+        width: 356px;
+        height: 107px;
+        padding: 1rem;
+        background-color: variables.$white-color;
+        font-family: var(--font-ubuntu);
+        border-radius: 10px;
+        margin-bottom: 1rem;
+    }
+
+    &__name {
+        font-size: 2rem;
+    }
+
+    &__no-activities-found {
+        font-family: var(--font-ubuntu);
+        text-align: center;
+        font-size: 1.5rem;
+        color: variables.$white-color;
+    }
+
+}
